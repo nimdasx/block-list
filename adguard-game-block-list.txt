@@ -1,3 +1,4 @@
+! Title: nimdasx - adguard game block list
 ||accountmtapi.mobilelegends.com^$important
 ||api.mobilelegends.com^$important
 ||play.mobilelegends.com^$important
