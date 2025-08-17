@@ -1,0 +1,5 @@
+||accountmtapi.mobilelegends.com^$important
+||api.mobilelegends.com^$important
+||play.mobilelegends.com^$important
+||mtacc.mobilelegends.com^$important
+||api.gms.moontontech.com^$important
